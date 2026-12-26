@@ -3,7 +3,7 @@ update: 2026-12-26
 ---
 # mochiOS AppStore 開発者規約
 
-現在、AppStoreおよびDeveloper ConsoleはmochiOS TeamのOwner本人専用です。外部開発者の登録、証明書の申請およびアプリの提出は受け付けていません。以下の規定は、これらのサービスへのアクセス権を付与するものではありません。
+現在、AppStoreおよびDeveloper Consoleへのアクセス権は、mochiOS TeamのOwnerのみが保持しています。外部開発者の登録、証明書の申請およびアプリの提出は受け付けていません。以下の規定は、これらのサービスへのアクセス権を付与するものではありません。
 
 本規約は、mochiOS AppStore、Developer Console、AppStore API、証明書発行その他の開発者向けサービスを利用する開発者に適用されます。
 
